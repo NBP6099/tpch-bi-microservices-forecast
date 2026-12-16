@@ -1,0 +1,22 @@
+Consulta ejecutada en GraphiQL:
+
+{
+  status {
+    databaseReady
+    factRows
+    monthlyPeriods
+  }
+}
+
+Respuesta:
+{
+  "data": {
+    "status": {
+      "databaseReady": true,
+      "factRows": 6001215,
+      "monthlyPeriods": 80
+    }
+  }
+}
+
+También se verificó por introspección la disponibilidad de status, monthlySales, regionFinancial, manufacturerPerformance y leadTimeSummary.

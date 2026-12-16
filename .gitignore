@@ -1,0 +1,30 @@
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local datasets and generated artefacts
+data/*
+!data/.gitkeep
+marts/*
+!marts/.gitkeep
+models/*
+!models/.gitkeep
+*.parquet
+*.sqlite3
+*.db
+*.log
+
+# Credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
